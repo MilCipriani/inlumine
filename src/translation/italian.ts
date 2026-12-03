@@ -108,7 +108,7 @@ export default {
         },
         card6: {
           name: 'Ilenia Casano',
-          details: 'Dottoressa in SC. Della Formazione, Peer alto contatto e Docente. Peer Supporter Alto Contatto e Baywearing, Holistic Babywearing (stretching dei meridiani), esperta in allattamento e pratiche preconcezionali, operatrice tecnica metamorfica. Aromaterapeuta e Coach alimentare A.M.A',
+          details: 'Dottoressa in SC. Della Formazione, Peer alto contatto e Docente. Peer Supporter Alto Contatto e Baywearing, Holistic Babywearing (stretching dei meridiani), esperta in allattamento e pratiche preconcezionali.',
         },
         card7: {
           name: 'Prisca Zocca',
